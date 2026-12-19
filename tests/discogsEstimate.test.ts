@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { SUPPORTED_CURRENCIES } from '../config/constants';
+import { SUPPORTED_CURRENCIES, currencyLabel } from '../config/constants';
 import { musicApiRoutes } from '../plugins/music/apiRoutes';
 import { DISCOGS_CURRENCIES } from '../plugins/music/constants';
 
@@ -40,4 +40,13 @@ test('a reader on a currency Discogs refuses gets a price in US dollars, labeled
 
 test('every currency Discogs quotes can be picked', () => {
   for (const code of DISCOGS_CURRENCIES) assert.ok((SUPPORTED_CURRENCIES as readonly string[]).includes(code), code);
+});
+
+test('Polish zloty can be picked for purchase prices without pretending Discogs quotes PLN', async () => {
+  assert.ok((SUPPORTED_CURRENCIES as readonly string[]).includes('PLN'));
+  assert.equal(DISCOGS_CURRENCIES.includes('PLN'), false);
+  assert.equal(currencyLabel('PLN', 'pl'), 'Złoty polski (zł)');
+  const { asked, reply } = await priceFor('PLN');
+  assert.deepEqual(asked, ['USD']);
+  assert.deepEqual(reply.price, { value: 10, currency: 'USD' });
 });

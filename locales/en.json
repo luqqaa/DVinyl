@@ -224,7 +224,8 @@
     "digimon": "Digimon",
     "fab": "Flesh and Blood",
     "boardgames": "Board Games",
-    "boardgame": "Board Game"
+    "boardgame": "Board Game",
+    "amiibo": "amiibo"
   },
   "index": {
     "welcome": "Hello",
@@ -278,7 +279,10 @@
     "digimon_total_label": "Digimon cards",
     "fab_total_label": "Flesh and Blood cards",
     "boardgames_total_label": "Total board games",
-    "top_designer_label": "Top Designer"
+    "top_designer_label": "Top Designer",
+    "amiibo_total_label": "Total amiibo",
+    "amiibo_sealed_label": "Sealed amiibo",
+    "amiibo_top_series_label": "Top amiibo series"
   },
   "modal": {
     "estimate_title": "Estimating...",
@@ -2925,5 +2929,45 @@
     "switch_label": "Show the 3D box or the photos",
     "view_3d": "3D",
     "view_photo": "Photos"
+  },
+  "add_amiibo": {
+    "title": "Add amiibo",
+    "desc": "Search AmiiboAPI by name, character or series.",
+    "search_placeholder": "Name, character or series...",
+    "results_title": "Results",
+    "no_results": "No amiibo found.",
+    "manual_entry": "Manual entry"
+  },
+  "confirm_amiibo": {
+    "title": "Confirm addition",
+    "config_title": "Review and complete",
+    "field_title": "Name",
+    "field_character": "Character",
+    "field_series": "amiibo series",
+    "field_game_series": "Game series",
+    "field_type": "Type",
+    "field_condition": "Condition",
+    "field_id": "amiibo ID",
+    "field_year": "Year",
+    "field_barcode": "Barcode",
+    "field_quantity": "Quantity",
+    "field_rating": "Rating (out of 5)",
+    "field_comments": "Notes / Comments",
+    "type_figure": "Figure",
+    "type_card": "Card",
+    "type_yarn": "Yarn",
+    "type_band": "Band",
+    "type_block": "Block",
+    "cond_sealed": "Sealed",
+    "cond_opened": "Opened (with packaging)",
+    "cond_loose": "Loose",
+    "cond_damaged": "Damaged",
+    "release_eu": "European release",
+    "release_jp": "Japanese release",
+    "release_na": "North American release",
+    "release_au": "Australian release"
+  },
+  "edit_amiibo": {
+    "title": "Edit amiibo"
   }
 }

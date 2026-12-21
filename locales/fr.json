@@ -224,7 +224,8 @@
     "digimon": "Digimon",
     "fab": "Flesh and Blood",
     "boardgames": "Jeux de société",
-    "boardgame": "Jeu de société"
+    "boardgame": "Jeu de société",
+    "amiibo": "amiibo"
   },
   "index": {
     "welcome": "Salut",
@@ -278,7 +279,10 @@
     "digimon_total_label": "Cartes Digimon",
     "fab_total_label": "Cartes Flesh and Blood",
     "boardgames_total_label": "Total jeux de société",
-    "top_designer_label": "Créateur Favori"
+    "top_designer_label": "Créateur Favori",
+    "amiibo_total_label": "Total des amiibo",
+    "amiibo_sealed_label": "amiibo scellés",
+    "amiibo_top_series_label": "Série amiibo principale"
   },
   "modal": {
     "estimate_title": "Estimation en cours...",
@@ -2925,5 +2929,45 @@
     "switch_label": "Afficher la boîte 3D ou les photos",
     "view_3d": "3D",
     "view_photo": "Photos"
+  },
+  "add_amiibo": {
+    "title": "Ajouter un amiibo",
+    "desc": "Recherchez dans AmiiboAPI par nom, personnage ou série.",
+    "search_placeholder": "Nom, personnage ou série...",
+    "results_title": "Résultats",
+    "no_results": "Aucun amiibo trouvé.",
+    "manual_entry": "Saisie manuelle"
+  },
+  "confirm_amiibo": {
+    "title": "Confirmer l'ajout",
+    "config_title": "Vérifier et compléter",
+    "field_title": "Nom",
+    "field_character": "Personnage",
+    "field_series": "Série amiibo",
+    "field_game_series": "Série de jeux",
+    "field_type": "Type",
+    "field_condition": "État",
+    "field_id": "Identifiant amiibo",
+    "field_year": "Année",
+    "field_barcode": "Code-barres",
+    "field_quantity": "Quantité",
+    "field_rating": "Note (sur 5)",
+    "field_comments": "Notes / Commentaires",
+    "type_figure": "Figurine",
+    "type_card": "Carte",
+    "type_yarn": "Peluche",
+    "type_band": "Bracelet",
+    "type_block": "Bloc",
+    "cond_sealed": "Scellé",
+    "cond_opened": "Ouvert (avec emballage)",
+    "cond_loose": "Sans emballage",
+    "cond_damaged": "Endommagé",
+    "release_eu": "Sortie européenne",
+    "release_jp": "Sortie japonaise",
+    "release_na": "Sortie nord-américaine",
+    "release_au": "Sortie australienne"
+  },
+  "edit_amiibo": {
+    "title": "Modifier l'amiibo"
   }
 }

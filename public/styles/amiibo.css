@@ -1,0 +1,22 @@
+.fa-amiibo::before {
+    content: "";
+    display: inline-block;
+    width: 1.25em;
+    height: 1em;
+    background-color: currentColor;
+    -webkit-mask: url("./amiibo.svg") center / contain no-repeat;
+    mask: url("./amiibo.svg") center / contain no-repeat;
+    vertical-align: -0.05em;
+}
+
+/* Amiibo collection and dashboard cards */
+a[href*="/amiibo/"] img.object-cover:not(.pointer-events-none) {
+    object-fit: contain !important;
+    padding: 8px;
+}
+
+/* Amiibo detail gallery thumbnails */
+body:has(a[href*="/amiibo/edit/"]) .thumb-btn img {
+    object-fit: contain !important;
+    padding: 2px;
+}
